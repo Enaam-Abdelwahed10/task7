@@ -4,8 +4,8 @@ import "react-toastify/dist/ReactToastify.css";
 import { AlertTriangle } from "lucide-react";
 import Header from "./components/Header";
 import Products from "./components/Products";
-import { translations } from "./components/translations"; 
-import { getSaved } from "./components/storage"; 
+import { translations } from "./components/Translations"; 
+import { getSaved } from "./components/Storage"; 
 
 const CART_LIMIT = 1000; 
 
